@@ -16,9 +16,13 @@
   
   ### Maze Rules:
 1 = Left
+
 2 = Right
+
 4 = Up
+
 8 = Down
+
 16 = Start Room
 
 The game ends when the player reaches a room with value 0.
